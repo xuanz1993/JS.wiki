@@ -18,3 +18,11 @@ var p = {
     }
 }
 ```
+2. Property Attributes
+* Attributes can specify the property can be writable, enumerated, and configured.
+* Use API to query and set property attributes. In order to:
+  * make added methods nonenumerable
+  * lock objects
+* Data property attributes: value, writable, enumerated, configurable
+* Accessor property: getter, setter, enumerated, configurable
+* To obtain the property descriptor for a named property of a specific object, call **object.getOwnPropertyDescriptor()**, works only for own properties.
