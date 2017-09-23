@@ -1,0 +1,1 @@
+[Link](https://toddmotto.com/understanding-the-this-keyword-in-javascript/)
